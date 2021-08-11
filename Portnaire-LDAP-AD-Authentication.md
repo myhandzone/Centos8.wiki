@@ -1,0 +1,1 @@
+https://documentation.portainer.io/v2.0/auth/ldap/
